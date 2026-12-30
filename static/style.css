@@ -49,19 +49,19 @@ section {
 }
 
 /* Meal plan table */
-#plan-table {
+#meal-plan-table {
     width: 100%;
     border-collapse: collapse;
     table-layout: fixed;
 }
 
-#plan-table thead{
+#meal-plan-table thead{
     background-color: #245C3A;
     color: white;
 }
 
-#plan-table th,
-#plan-table td {
+#meal-plan-table th,
+#meal-plan-table td {
     border: 1px solid #D8CDE5;
     padding: 12px;
     text-align: center;

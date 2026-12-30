@@ -8,9 +8,8 @@
         <title>Pursuit Planning</title>
 
         <!-- Link your CSS file -->
-        <link rel="stylesheet" href="style.css">
+        <link rel="stylesheet" href="../static/style.css">
     </head>
-    <link  rel="stylesheet" href= "../static/style.css">
     <body>
         <nav>
             <ul>
@@ -23,12 +22,10 @@
 
         <main>
             <section id="plan">
-                 <button id="generate button">
+                 <button id="generate-button">
                     Generate Meal Plan
-                    document.getElementById("generate buton")
-                    .addEventListener("click", generateMealPlan)
                 </button>
-                <table id="plan-table">
+                <table id="meal-plan-table">
                     <thead>
                         <tr>
                             <th>Day</th>
@@ -38,7 +35,7 @@
                         </tr>
                     </thead>
 
-                    <tbody>
+                    <tbody id="meal-plan-table-body">
                         <tr>
                             <th>Monday</th>
                             <td></td>
@@ -86,6 +83,6 @@
                 </table>
             </section>
         </main>
-         <script src="../templates/script.js"></script>
+        <script src="../static/script.js"></script>
     </body>
 </html>

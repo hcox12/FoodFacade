@@ -8,7 +8,8 @@
         <title>Pursuit Planning</title>
 
         <!-- Link your CSS file -->
-        <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}"> 
+        <link rel="stylesheet" href="style.css">
+    </head>
 
     <body>
         <nav>
@@ -22,12 +23,7 @@
 
         <main>
             <section id="plan">
-                <button id="generate button">
-                    Generate Meal Plan
-                    document.getElementById("generate buton")
-                    .addEventListener("click", generateMealPlan)
-
-                </button>
+                <button id="generate button">Generate Meal Plan</button>
                 <table id="plan-table">
                     <thead>
                         <tr>
@@ -86,6 +82,5 @@
                 </table>
             </section>
         </main>
-        <script src="{{ url_for('static', filename='script.js') }}"></script>
     </body>
 </html>
